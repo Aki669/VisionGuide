@@ -49,6 +49,3 @@ The database file `server/data.db` is created on the first start. To reset it, s
 - To find a route, the start and destination are sent to routing.openstreetmap.de. They are not saved in our database.
 - Dictation may send audio to the browser maker's speech service, and it does not work in every browser.
 
-## Use of AI
-
-We used an AI assistant (Claude) to help write this project.
